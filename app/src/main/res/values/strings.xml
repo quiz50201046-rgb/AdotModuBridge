@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">에이닷올 DroidPod</string>
+
+    <!-- 상단 컨트롤 바 -->
+    <string name="btn_home">홈</string>
+    <string name="btn_back">뒤로</string>
+    <string name="btn_reload">새로고침</string>
+    <string name="btn_keep_on">화면유지 ON</string>
+    <string name="btn_keep_off">화면유지 OFF</string>
+    <string name="btn_open_external">브라우저</string>
+
+    <!-- 하단 입력 바 -->
+    <string name="hint_prompt">에이닷올에 보낼 질문 입력</string>
+    <string name="desc_prompt">질문 입력창</string>
+    <string name="btn_send">전송</string>
+    <string name="btn_read_reply">응답읽기</string>
+
+    <!-- 마지막 응답 영역 -->
+    <string name="label_last_reply">마지막 응답</string>
+    <string name="btn_copy">복사</string>
+    <string name="btn_close">닫기</string>
+    <string name="reply_empty">표시할 응답이 없습니다.</string>
+    <string name="clipboard_label">에이닷올 응답</string>
+
+    <!-- 팝업 창 -->
+    <string name="label_popup">새 창 (팝업)</string>
+    <string name="btn_popup_close">팝업 닫기</string>
+
+    <!-- 상태(txt_status) -->
+    <string name="status_loading">로딩 중</string>
+    <string name="status_ready">준비됨</string>
+    <string name="status_sending">전송 중</string>
+    <string name="status_sent">전송됨</string>
+    <string name="status_copied">복사됨</string>
+    <string name="status_error">오류</string>
+    <string name="status_ready_hint">질문을 확인한 뒤 [전송]을 눌러 주세요</string>
+    <string name="status_external_opened">외부 브라우저로 열었습니다</string>
+    <string name="status_blocked_google">Google 로그인 차단 안내</string>
+    <string name="status_google_cancelled">Google 로그인을 취소했습니다</string>
+    <string name="status_first_page">첫 페이지입니다</string>
+
+    <!-- 오류 상세 -->
+    <string name="err_url">허용되지 않은 주소입니다</string>
+    <string name="err_no_reply">읽을 응답이 없습니다</string>
+    <string name="err_external">외부 브라우저를 열 수 없습니다</string>
+    <string name="err_load">페이지를 불러오지 못했습니다</string>
+    <string name="err_send_script">전송 스크립트를 실행하지 못했습니다</string>
+    <string name="err_parse">결과를 해석하지 못했습니다</string>
+    <string name="err_empty_prompt">보낼 질문이 비어 있습니다</string>
+
+    <!-- Google 로그인 안내 -->
+    <string name="google_login_title">Google 로그인 안내</string>
+    <string name="google_login_message">Google 로그인은 앱 안의 화면(WebView)에서 보안 정책상 차단(disallowed_useragent)될 수 있습니다.\n\n[외부 브라우저로 열기]를 눌러 Chrome에서 로그인한 뒤, 다시 이 앱으로 돌아와 주세요.</string>
+    <string name="btn_open_external_full">외부 브라우저로 열기</string>
+    <string name="btn_cancel">취소</string>
+</resources>
